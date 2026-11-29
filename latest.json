@@ -1,26 +1,26 @@
 {
-  "version": "1.20.2",
-  "name": "YouTube Music 1.20.2",
+  "version": "1.20.3",
+  "name": "YouTube Music 1.20.3",
   "published_at": "2026-11-29",
   "notes": {
-    "de": "Version F (WMP XP) Hotkey-Parität mit Version E: Direkte Einzeltasten V (Nächster Modus), Shift+V (Vorheriger Modus), P (Pin/Shuffle) und C (Farbpalette) im F11-Audio-Modus (inkl. Shadow-DOM-Input-Schutz).",
-    "en": "Version F (WMP XP) Hotkey-Parität mit Version E: Direkte Einzeltasten V (Nächster Modus), Shift+V (Vorheriger Modus), P (Pin/Shuffle) und C (Farbpalette) im F11-Audio-Modus (inkl. Shadow-DOM-Input-Schutz)."
+    "de": "Updater-Feinschliff: pending-Zustand nach Update-Installation zurücksetzen, Update-Pille direkt ausblenden, Git-Dialog-Fortschrittstext präzisiert und BatchMode/Timeout für SSH-Fetch erzwungen.",
+    "en": "Updater-Feinschliff: pending-Zustand nach Update-Installation zurücksetzen, Update-Pille direkt ausblenden, Git-Dialog-Fortschrittstext präzisiert und BatchMode/Timeout für SSH-Fetch erzwungen."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "c4487230bec5cf5d740c92787c5efd5830f14ccad0e8e3150d55838eee90d1ba",
-      "size": 481484,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.2/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "c34c0a022cb4c914f15da393424248ae39c8dafcb3bb914e0ec9dce278073b56",
+      "size": 481613,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.3/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "bfc21146acb79096780e889c99dc8895c6fd6fe4dddb28456ab14d8f32c3eb24",
-      "size": 479854,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.2/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "1725c5481ff9ff54ad7407ea516659d1d9787a0a811724a71069b308b74d422c",
+      "size": 479984,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.3/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "fc9377dc2601eaa624b0da495fb7e4a2b1bc8a3424144e3cef9b9c5fde132d6e",
-      "size": 1159592,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.2/youtube-music.py"
+      "sha256": "064375c9a39cfd885f64db7c4eaab846d5ff5ab2c18deafc9e3b0ace60fdbd9f",
+      "size": 1160302,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.20.3/youtube-music.py"
     }
   }
 }
