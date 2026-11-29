@@ -1,26 +1,36 @@
 {
-  "version": "1.17.0",
-  "name": "YouTube Music 1.17.0",
+  "version": "1.17.1",
+  "name": "YouTube Music 1.17.1",
   "published_at": "2026-11-29",
   "notes": {
-    "de": "Neuer Audio-Vollbild-Stil Version F (WMP XP Visualisations, 12 Start-Modi)",
-    "en": "Neuer Audio-Vollbild-Stil Version F (WMP XP Visualisations, 12 Start-Modi)"
+    "de": "WMP XP Vollbild-Re-Entry-Fix (releaseCanvases statt 0x0-Leinwand), Cover z-index & dynamischer Fullscreen-Klassen-Cleanup, Aura-Content-Type/Accept-Härtung & Log-Rauschfilter.",
+    "en": "WMP XP Vollbild-Re-Entry-Fix (releaseCanvases statt 0x0-Leinwand), Cover z-index & dynamischer Fullscreen-Klassen-Cleanup, Aura-Content-Type/Accept-Härtung & Log-Rauschfilter."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "aaec85326006882e4c579fae395527ee476d6efa66259bdc29642a273ee3feaf",
-      "size": 430203,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "e4c87f8227fa12d79933f8b10b4857fcffb2a4fc0c48235290c267532c5a0e72",
+      "size": 430777,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.1/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "30e451e4ae9ecc768ec3e49e8c8928602e60b2f39c09821335f4258f47687394",
-      "size": 428585,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "67cda714fa6abcbb33ee41585fec013e054ce7ffbbb17918168afa73f8e76e2e",
+      "size": 429161,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.1/YouTubeMusic-Linux-Installer.zip"
+    },
+    "YouTubeMusic-Setup.exe": {
+      "sha256": "1685cc607630520760fa6d5c350902d09d98717963dfa133c30abf2d6e0952fd",
+      "size": 145582745,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.1/YouTubeMusic-Setup.exe"
+    },
+    "YouTubeMusic-Windows-Portable.zip": {
+      "sha256": "35efcca6e6e763d79369921c9a367efe9a2d8274b109ff34e9d50841de1bfde5",
+      "size": 219398857,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.1/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "ee85b8dc24216b88d293313ee1816e985e48ff5ee83cc70051d92b84c16d3a57",
-      "size": 1043352,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.0/youtube-music.py"
+      "sha256": "e38fc1065b4d42c030645c133a1f58f184a42eafe6965de7508a1bed76785d45",
+      "size": 1044283,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.17.1/youtube-music.py"
     }
   }
 }
