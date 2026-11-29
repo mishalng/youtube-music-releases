@@ -1,26 +1,26 @@
 {
-  "version": "1.18.1",
-  "name": "YouTube Music 1.18.1",
+  "version": "1.19.0",
+  "name": "YouTube Music 1.19.0",
   "published_at": "2026-11-29",
   "notes": {
-    "de": "Bugfixes & Performance: Title-Ping-Pong in syncBarFullscreenButton (600 ms) sowie synchroner DOM-Tooltip-Scan und ensureContentMask Layout-Thrashing behoben; LoAF-Stall-Attribution und präzisere UI-Diagnose (False-Positive Dead-Click & 3s-Idle-Filter).",
-    "en": "Bugfixes & Performance: Title-Ping-Pong in syncBarFullscreenButton (600 ms) sowie synchroner DOM-Tooltip-Scan und ensureContentMask Layout-Thrashing behoben; LoAF-Stall-Attribution und präzisere UI-Diagnose (False-Positive Dead-Click & 3s-Idle-Filter)."
+    "de": "Version F (WMP XP) um Shuffle-Kategorien (8 Familien) erweitert und Vollbild-Einstellungen kontextuell aufgeräumt.",
+    "en": "Version F (WMP XP) um Shuffle-Kategorien (8 Familien) erweitert und Vollbild-Einstellungen kontextuell aufgeräumt."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "d0d15b1400e4deee2fdc9227bbc14bb162f9ffeb932c7b275d04fea1ba390462",
-      "size": 470714,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "04ac004479520ace3b5908778b30b855972db476e436109076be69e5c12fd002",
+      "size": 473363,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.19.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "339be87636fc8ea12dcabc856708fb216df0aa070d528f414361136f43c684fe",
-      "size": 469085,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "8c4f5d0485a28f57fdb29961ab2515c134858e064859c8edd8ca7f1c3659dd50",
+      "size": 471733,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.19.0/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "847b15893919ad6e9e7ce2ef6aa20ff167f713dbb69ba0cd8b12833347ac57ce",
-      "size": 1129496,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/youtube-music.py"
+      "sha256": "e3a86c759f76b6fdfe4241a5686340c3019d58bcc922478d3960dbe273d188d8",
+      "size": 1136390,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.19.0/youtube-music.py"
     }
   }
 }
