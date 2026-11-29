@@ -1,26 +1,26 @@
 {
-  "version": "1.18.0",
-  "name": "YouTube Music 1.18.0",
+  "version": "1.18.1",
+  "name": "YouTube Music 1.18.1",
   "published_at": "2026-11-29",
   "notes": {
-    "de": "Version F (WMP XP Visualisations) additiv von 12 auf 24 Modi erweitert (inkl. Scope, Starburst, Vortex, Jellyfish, Glow, Kaleidoscope, Acid Burn, Nightscape, Rolling Waves, Laser Show, Bouncing Balls & Wormhole).",
-    "en": "Version F (WMP XP Visualisations) additiv von 12 auf 24 Modi erweitert (inkl. Scope, Starburst, Vortex, Jellyfish, Glow, Kaleidoscope, Acid Burn, Nightscape, Rolling Waves, Laser Show, Bouncing Balls & Wormhole)."
+    "de": "Bugfixes & Performance: Title-Ping-Pong in syncBarFullscreenButton (600 ms) sowie synchroner DOM-Tooltip-Scan und ensureContentMask Layout-Thrashing behoben; LoAF-Stall-Attribution und präzisere UI-Diagnose (False-Positive Dead-Click & 3s-Idle-Filter).",
+    "en": "Bugfixes & Performance: Title-Ping-Pong in syncBarFullscreenButton (600 ms) sowie synchroner DOM-Tooltip-Scan und ensureContentMask Layout-Thrashing behoben; LoAF-Stall-Attribution und präzisere UI-Diagnose (False-Positive Dead-Click & 3s-Idle-Filter)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "cb096702b51cadc624852ce04bb67f217874233171bee38fe864885dff6ce174",
-      "size": 468364,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "d0d15b1400e4deee2fdc9227bbc14bb162f9ffeb932c7b275d04fea1ba390462",
+      "size": 470714,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "8843110226ef2c07b4d545aed09d9544ba21f68eefd3eeeadb2b48ed9f9e0f4c",
-      "size": 466734,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "339be87636fc8ea12dcabc856708fb216df0aa070d528f414361136f43c684fe",
+      "size": 469085,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "9031cf7f52e74db174ec10b89b4819a81dc5213b22cd9b9a9dc49d9042e06dfd",
-      "size": 1123837,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.0/youtube-music.py"
+      "sha256": "847b15893919ad6e9e7ce2ef6aa20ff167f713dbb69ba0cd8b12833347ac57ce",
+      "size": 1129496,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.18.1/youtube-music.py"
     }
   }
 }
