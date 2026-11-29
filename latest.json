@@ -1,26 +1,26 @@
 {
-  "version": "1.21.2",
-  "name": "YouTube Music 1.21.2",
+  "version": "1.21.3",
+  "name": "YouTube Music 1.21.3",
   "published_at": "2026-11-29",
   "notes": {
-    "de": "Diagnose-, Fullscreen- & Updater-Fixes (v1.21.2): Grace-Window gegen False-Positive QT_CLICK_DROPPED, einzelner Resize-Fallback bei exit_fullscreen, konsistentes active_style und 1.5s Update-Button-Cooldown.",
-    "en": "Diagnose-, Fullscreen- & Updater-Fixes (v1.21.2): Grace-Window gegen False-Positive QT_CLICK_DROPPED, einzelner Resize-Fallback bei exit_fullscreen, konsistentes active_style und 1.5s Update-Button-Cooldown."
+    "de": "Modus 29 (Musical Colors · Stained Glass) um flüssige Gitter-Wellenbewegung, spektrale Zell-Helligkeit und wandernde Farbwechsel ergänzt.",
+    "en": "Modus 29 (Musical Colors · Stained Glass) um flüssige Gitter-Wellenbewegung, spektrale Zell-Helligkeit und wandernde Farbwechsel ergänzt."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "58c46d4271374bf53d3bcbf9df2330cfca5074ce0f6c182b7c19c76f0af36c0a",
-      "size": 498454,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.2/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "528f7a1a58e26a533727fdbbb7360e0259d517a0198cda710da83597837b2d9e",
+      "size": 500196,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.3/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "29711dfec21e59a9fff2b8e52edcb73427815622f31e2f456d01da88c449010b",
-      "size": 496822,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.2/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "b23c6a828197bfa5d15739d2f43261b4460eaf9c17b97dd919f623ac553b964e",
+      "size": 498563,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.3/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "317521a1b9009f6eaabbd9b6bdee943498827749402823700a460503abaa7c7b",
-      "size": 1187133,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.2/youtube-music.py"
+      "sha256": "082922e96d063464c237a45425900d01efa4cab48703ce3c515fae27b891ba9a",
+      "size": 1190187,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.3/youtube-music.py"
     }
   }
 }
