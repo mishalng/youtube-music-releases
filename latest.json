@@ -1,26 +1,26 @@
 {
-  "version": "1.21.6",
-  "name": "YouTube Music 1.21.6",
-  "published_at": "2026-11-29",
+  "version": "1.21.7",
+  "name": "YouTube Music 1.21.7",
+  "published_at": "2026-12-01",
   "notes": {
-    "de": "Playlist-Performance & Maintenance-Fix (v1.21.6): flex: 1 1 0% auf #secondary für große Playlisten (Liked Songs) sowie Eliminierung sekündlicher Search-Box-Stylesheet-/Reflow-Invalidierungen.",
-    "en": "Playlist-Performance & Maintenance-Fix (v1.21.6): flex: 1 1 0% auf #secondary für große Playlisten (Liked Songs) sowie Eliminierung sekündlicher Search-Box-Stylesheet-/Reflow-Invalidierungen."
+    "de": "Wayland-Maximize & Repaint-Fix (v1.21.7): Vermeidet doppelten Resize (2544x1352 -> 2560x1406) bei exit_fullscreen/Maximize über is_max_visual() und begrenzt changeEvent-Transparenz-Repaints auf echte Statuswechsel.",
+    "en": "Wayland-Maximize & Repaint-Fix (v1.21.7): Vermeidet doppelten Resize (2544x1352 -> 2560x1406) bei exit_fullscreen/Maximize über is_max_visual() und begrenzt changeEvent-Transparenz-Repaints auf echte Statuswechsel."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "20f847caf733b7756add55c47926afe0d56367852b9f33e7b10f9aaa0d0025ec",
-      "size": 500725,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.6/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "44015aa86d9237e1b1a99040fe345e3e8e6b36edca431e51c47689db5585a211",
+      "size": 500875,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.7/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "ca0413eefeb036d9521784006b0c494cd938a570c42afa993a93b44a982ea2d9",
-      "size": 499091,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.6/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "b1c204b38d00cbd44355ef417055e69cebcf3921f05751fe393669df0fbff2e2",
+      "size": 499242,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.7/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "7c9c540b75441865731864ec8bbbdab6a9eef06eaf95b0e27f8aea3cd178742b",
-      "size": 1191317,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.6/youtube-music.py"
+      "sha256": "6b84db6f70f944b50be0fe93ce38a71e404bb851b9485e3f505df60b43b6eda1",
+      "size": 1192192,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.21.7/youtube-music.py"
     }
   }
 }
