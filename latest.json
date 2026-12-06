@@ -1,26 +1,26 @@
 {
-  "version": "1.26.0",
-  "name": "YouTube Music 1.26.0",
+  "version": "1.27.0",
+  "name": "YouTube Music 1.27.0",
   "published_at": "2026-12-06",
   "notes": {
-    "de": "Lofi & ASCII Visualizer v1.26.0: Cover Sphere + 62 Potential-Flow Lines + Molten Wake + Canvas Title, Emissive #000000 ASCII with Foreground Occlusion, Sleek Dusk Jet with White Strobes & Randomized Flight Directions, Inverse-Mapped 3D Jellyfish",
-    "en": "Lofi & ASCII Visualizer v1.26.0: Cover Sphere + 62 Potential-Flow Lines + Molten Wake + Canvas Title, Emissive #000000 ASCII with Foreground Occlusion, Sleek Dusk Jet with White Strobes & Randomized Flight Directions, Inverse-Mapped 3D Jellyfish"
+    "de": "Lofi & ASCII Visualizer v1.27.0: Lufthansa Pixel-Art Airliner mit roten/grünen Flügellichtern, Chrome-Marble Cover Sphere + Top-Left->Bottom-Right Wake, reines Astspitzen-Rascheln bei den Baumkronen, Sterne ausschließlich im klaren Himmel & 5 kuratierte Modi",
+    "en": "Lofi & ASCII Visualizer v1.27.0: Lufthansa Pixel-Art Airliner mit roten/grünen Flügellichtern, Chrome-Marble Cover Sphere + Top-Left->Bottom-Right Wake, reines Astspitzen-Rascheln bei den Baumkronen, Sterne ausschließlich im klaren Himmel & 5 kuratierte Modi"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "932997c3aa86f728a9503d495350bdb06dac0194bcac9b17fd7bfbe1a0b85f3a",
-      "size": 1206085,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.26.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "9b45cbae6847e644fa4625a6afd3dad1ab438a4704ce555a21efc68352690ada",
+      "size": 1200620,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.27.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "35a757dc36c4eb4f95cf2710c7373ce8a6666a64ba627079c8483a7ab7b0a76c",
-      "size": 1204367,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.26.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "1117005a264d3e743a837c7d034c1b11a9c86dc0dfaf44199a57fa9e91c50664",
+      "size": 1198902,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.27.0/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "90fcc0df847ce5d3f029b709200a01f7f7b7a3a4133bf4dc621e46539863f190",
-      "size": 1465584,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.26.0/youtube-music.py"
+      "sha256": "0759e7b2151e0d875c8bc0be65a1064c1b7ecbc2534c4da25d954bc89705abfd",
+      "size": 1455877,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.27.0/youtube-music.py"
     }
   }
 }
