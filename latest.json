@@ -1,26 +1,26 @@
 {
-  "version": "1.22.1",
-  "name": "YouTube Music 1.22.1",
+  "version": "1.22.2",
+  "name": "YouTube Music 1.22.2",
   "published_at": "2026-12-06",
   "notes": {
-    "de": "Entfernung des experimentellen OLED-Modus und Wiederherstellung des bewährten v1.21.7-Darstellungsstands",
-    "en": "Entfernung des experimentellen OLED-Modus und Wiederherstellung des bewährten v1.21.7-Darstellungsstands"
+    "de": "Neues Update für YouTube Music Desktop mit Leistungsverbesserungen und Fehlerbehebungen.",
+    "en": "Neues Update für YouTube Music Desktop mit Leistungsverbesserungen und Fehlerbehebungen."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "43f29fe6fa35586a5ab9a063e1d221df5d8e5da2002c04585e85ba7b3e274b42",
-      "size": 500874,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "c84f63421242e1fef7fffb8869518afc395d73e9ac967295046cc2ba6b925c89",
+      "size": 500987,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.2/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "bc3433c56515d08503622658237970f4a9abcb594bd6038e7b3b064e2e5c3980",
-      "size": 499242,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "8a18a217fd0e09e6ec8ca600eb2a86b0223024dc82fff192ada7ada716788ef3",
+      "size": 499354,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.2/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "b5cd940a42131207a08910e57db9955c363b30e3fd0be451b71a1cc177ab401d",
-      "size": 1192192,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.1/youtube-music.py"
+      "sha256": "4d4ea8acd7f65cfd3cf380442df489e55057529aff90285bbc2bd1d8b9ac29b3",
+      "size": 1193301,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.22.2/youtube-music.py"
     }
   }
 }
