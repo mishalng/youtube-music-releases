@@ -1,26 +1,26 @@
 {
-  "version": "1.28.0",
-  "name": "YouTube Music 1.28.0",
+  "version": "1.29.0",
+  "name": "YouTube Music 1.29.0",
   "published_at": "2026-12-06",
   "notes": {
-    "de": "Lofi & ASCII Visualizer v1.28.0: Unified psi+Karman Cover Marble, 8-Frame Voronoi Pine Flipbook, 25% Crossfade Clouds, 3/4 Lufthansa LODs + Twin Contrails, 3D ASCII Saturn & Midnight Rain Window",
-    "en": "Lofi & ASCII Visualizer v1.28.0: Unified psi+Karman Cover Marble, 8-Frame Voronoi Pine Flipbook, 25% Crossfade Clouds, 3/4 Lufthansa LODs + Twin Contrails, 3D ASCII Saturn & Midnight Rain Window"
+    "de": "Lofi & ASCII v1.29.0: Analytic |grad psi| Cover Flow, Chrome Marble Illumination, Clean Floating Title Sprite & 3-LOD Lufthansa Pixel-Art Jet with Engine-Anchored Contrails",
+    "en": "Lofi & ASCII v1.29.0: Analytic |grad psi| Cover Flow, Chrome Marble Illumination, Clean Floating Title Sprite & 3-LOD Lufthansa Pixel-Art Jet with Engine-Anchored Contrails"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "a6bd526940aec124f6543e3b24935da1960c442110d872d8b65d721bb3de6018",
-      "size": 1390142,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.28.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "b985f3d35cecc4e19f4f53e88ed575d73c2f1f48aa5f72a0c30f3327a2b7551a",
+      "size": 1399044,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.29.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "92c1039d76deb3bfeb390ced2d3cd4b13b9d4a3564834aefcdb3cee34e2a3dd0",
-      "size": 1388416,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.28.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "f88678222a41b336280fe8fd20b5b8cb294513bc6bc3ecc137cc7bb06b43d903",
+      "size": 1397318,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.29.0/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "f941b7ece36d0088c3468efce8fc753a302870ce99cea7ca6511dbb888582ef7",
-      "size": 1563978,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.28.0/youtube-music.py"
+      "sha256": "75698b6a3daff3b48d726fe2a010a35bfc8420c5d5479c1ad097679cafc8efc8",
+      "size": 1575689,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.29.0/youtube-music.py"
     }
   }
 }
