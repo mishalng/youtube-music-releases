@@ -1,26 +1,26 @@
 {
-  "version": "1.30.0",
-  "name": "YouTube Music 1.30.0",
-  "published_at": "2026-12-06",
+  "version": "1.31.0",
+  "name": "YouTube Music 1.31.0",
+  "published_at": "2026-12-08",
   "notes": {
-    "de": "Lofi & ASCII Visualizer v1.30.0: Liquid-Chrome AA Sphere & Velocity Flow, Runtime Voronoi Canopy Warp, 2-Layer Parallax Clouds, Optical Rain Refraction & Braille-Limb Saturn",
-    "en": "Lofi & ASCII Visualizer v1.30.0: Liquid-Chrome AA Sphere & Velocity Flow, Runtime Voronoi Canopy Warp, 2-Layer Parallax Clouds, Optical Rain Refraction & Braille-Limb Saturn"
+    "de": "Style G Visualizer Overhaul v1.31.0: Refined Lufthansa Jet & Climbing Distant Trails, Pure Chrome Sphere (Cover/Title-Free), Open-Lane Animated Jellyfish, Daytime Pine & Moon Scene, Soft City Rain Bokeh",
+    "en": "Style G Visualizer Overhaul v1.31.0: Refined Lufthansa Jet & Climbing Distant Trails, Pure Chrome Sphere (Cover/Title-Free), Open-Lane Animated Jellyfish, Daytime Pine & Moon Scene, Soft City Rain Bokeh"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "e87ac5466904a36a9ccf85a1667f67c9544e89c75613d227c1928f7f5e8407c6",
-      "size": 1355907,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.30.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "c5020b3c39825453172cc4e5af0009de8628df3cc350e3f51cbf0e6e04a4cb72",
+      "size": 1763703,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.31.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "318297e0b9d42803513aa67c005be381769a894562a7fcb71edb41c4dd6cbdf1",
-      "size": 1354182,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.30.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "cf7c5dbcf5b9a3022d6ac73ff41f9e98093c0f62d2c8f9b1dd4f1c4e245ca64f",
+      "size": 1761978,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.31.0/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "6256fda62313732279f7dbe74c34d984e38b5417dd3e7ee7b9319043122da28b",
-      "size": 1577925,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.30.0/youtube-music.py"
+      "sha256": "3800594f54d8266a592e658793b9a507822aa308b48ae9a0157116c21528e814",
+      "size": 1632040,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.31.0/youtube-music.py"
     }
   }
 }
