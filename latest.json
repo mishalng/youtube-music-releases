@@ -21,6 +21,16 @@
       "sha256": "1778e8217e1b25135031b09b5dabc1c1fa4d8ed6629a5c4b19cfd07a99a18a34",
       "size": 1696686,
       "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/youtube-music.py"
+    },
+    "YouTubeMusic-Setup.exe": {
+      "sha256": "42f49e96ade0941b98fa24e2b78282009e1ab1c29d32eea696d315a299ba7f91",
+      "size": 146773365,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-Setup.exe"
+    },
+    "YouTubeMusic-Windows-Portable.zip": {
+      "sha256": "6d170ccd64519d00da6a2a9afe5b03138c46ac85a8b6baa82f649ab7be5d3fd9",
+      "size": 220862655,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-Windows-Portable.zip"
     }
   }
 }
