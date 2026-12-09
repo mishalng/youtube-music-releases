@@ -1,26 +1,26 @@
 {
-  "version": "1.33.6",
-  "name": "YouTube Music 1.33.6",
+  "version": "1.33.7",
+  "name": "YouTube Music 1.33.7",
   "published_at": "2026-12-09",
   "notes": {
-    "de": "Benachrichtigungs-Toast: größere blaue Schrift, mittig ausgerichtet, kompaktere Breite",
-    "en": "Benachrichtigungs-Toast: größere blaue Schrift, mittig ausgerichtet, kompaktere Breite"
+    "de": "Benachrichtigungs-Toast: Text-Toasts ohne leeres Feld, Text/Link/X mittig in einer Zeile, X im Kasten, Design-Tokens im 4/8-px-Raster",
+    "en": "Benachrichtigungs-Toast: Text-Toasts ohne leeres Feld, Text/Link/X mittig in einer Zeile, X im Kasten, Design-Tokens im 4/8-px-Raster"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "dee2674ca6138c8ce6fbd5320f83c29f82bdcece69f76516b55c9cba2a7874e4",
-      "size": 1874806,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.6/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "17aa71d045f460dd5bd16df6b41d2870794b00313bb8a35afcbd08b174c18c47",
+      "size": 1875197,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.7/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "311e8dd4c2f1261eb058b234206ee42b57da70f3865ca5b0c8563b81f2099e54",
-      "size": 1873072,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.6/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "525230d030deb67e4bfa5f5441b448031b539ea8dc98ce2a170c6354411ba8b5",
+      "size": 1873464,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.7/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "778dc981c25cf76985f354181bae8bb83aff3a055a92638a64f025016d71d5c1",
-      "size": 1698186,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.6/youtube-music.py"
+      "sha256": "3d7d0c687f24580d1024d9022485c91803348be1e40d29e7612fef564325e57f",
+      "size": 1700319,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.7/youtube-music.py"
     }
   }
 }
