@@ -1,36 +1,26 @@
 {
-  "version": "1.33.4",
-  "name": "YouTube Music 1.33.4",
-  "published_at": "2026-12-08",
+  "version": "1.33.5",
+  "name": "YouTube Music 1.33.5",
+  "published_at": "2026-12-09",
   "notes": {
-    "de": "Kleineres Benachrichtigungsfenster, jetzt rechts neben der Seitenleiste direkt über der Playerleiste",
-    "en": "Kleineres Benachrichtigungsfenster, jetzt rechts neben der Seitenleiste direkt über der Playerleiste"
+    "de": "Benachrichtigungs-Toast: korrekte Größe (nicht mehr bildschirmhoch), Text/Link/X mittig ausgerichtet, auch im Vollbild",
+    "en": "Benachrichtigungs-Toast: korrekte Größe (nicht mehr bildschirmhoch), Text/Link/X mittig ausgerichtet, auch im Vollbild"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "7ce7b456098a3f452f3bab44b89fb7313a99d6d572f5420ada4d9fafd7e2d2dd",
-      "size": 1874598,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "5ab6598ef7f6122f960ea665a36065d90b56db2c3a248229a3950b9a8cccb0bf",
+      "size": 1874712,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.5/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "36a3088b1ea3cc89a7a1fbe01674a769a7ab059d756099e2337ef42912c2cea8",
-      "size": 1872864,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "a2b53cf4c38d565f7e079e4a337b89ea6732b8868f327646c2e853f3f066af6f",
+      "size": 1872978,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.5/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "1778e8217e1b25135031b09b5dabc1c1fa4d8ed6629a5c4b19cfd07a99a18a34",
-      "size": 1696686,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/youtube-music.py"
-    },
-    "YouTubeMusic-Setup.exe": {
-      "sha256": "42f49e96ade0941b98fa24e2b78282009e1ab1c29d32eea696d315a299ba7f91",
-      "size": 146773365,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-Setup.exe"
-    },
-    "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "6d170ccd64519d00da6a2a9afe5b03138c46ac85a8b6baa82f649ab7be5d3fd9",
-      "size": 220862655,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.4/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "25203849d688eff1b1e94bb1ef400c5368fc7c0d751a2fdae4b9ca646d65dcb2",
+      "size": 1697533,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.33.5/youtube-music.py"
     }
   }
 }
