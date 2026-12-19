@@ -1,36 +1,36 @@
 {
-  "version": "1.35.0",
-  "name": "YouTube Music 1.35.0",
+  "version": "1.36.0",
+  "name": "YouTube Music 1.36.0",
   "published_at": "2026-12-19",
   "notes": {
-    "de": "Style G (Mode 0): 5 originale F-4D/YF-4D Phantom II Lackierungen (SEA 1966, YF-4D 1974 Rot/Weiß, Hill Grey 1974, Euro-1 1980, Osean 1965), 3 Entfernungs-Tiers inkl. 4-Ship Finger-Four & 3-Ship Steigflug, blaue Nachbrenner-Variante, stärkere proportionale Kondensstreifen sowie Resize-/Ringpuffer-Reset. Enthält alle Windows-Artefakte (inkl. v1.34.4 Security-/WebEngine-Updates).",
-    "en": "Style G (Mode 0): 5 originale F-4D/YF-4D Phantom II Lackierungen (SEA 1966, YF-4D 1974 Rot/Weiß, Hill Grey 1974, Euro-1 1980, Osean 1965), 3 Entfernungs-Tiers inkl. 4-Ship Finger-Four & 3-Ship Steigflug, blaue Nachbrenner-Variante, stärkere proportionale Kondensstreifen sowie Resize-/Ringpuffer-Reset. Enthält alle Windows-Artefakte (inkl. v1.34.4 Security-/WebEngine-Updates)."
+    "de": "Style G (Mode 0): Solo-F-4D/YF-4D Phantom II für mehr Abwechslung (nah 184x52 ohne Haze mit vollen Marker-Lichtern, mittel 138x39, fern 52x16 & sehr fern 26x8 Steigflug), 8er-Design-Pool aus allen Referenzbildern (+ SEA 1967 Gold, SEA 1974 Wraparound, Grey 1980 Slate), SQUAD_CHANCE 0.15 / SOLO 0.23, Ringpuffer auf 1280 erhöht (kein Abreißen bei 4er-Formation) und saubere Höhen-Trennung zum Haupt-Jet.",
+    "en": "Style G (Mode 0): Solo-F-4D/YF-4D Phantom II für mehr Abwechslung (nah 184x52 ohne Haze mit vollen Marker-Lichtern, mittel 138x39, fern 52x16 & sehr fern 26x8 Steigflug), 8er-Design-Pool aus allen Referenzbildern (+ SEA 1967 Gold, SEA 1974 Wraparound, Grey 1980 Slate), SQUAD_CHANCE 0.15 / SOLO 0.23, Ringpuffer auf 1280 erhöht (kein Abreißen bei 4er-Formation) und saubere Höhen-Trennung zum Haupt-Jet."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "f8002fdd8425e0f8bd57cf6e08088b9cecdfcaa04844a2a255196db9624ba19c",
-      "size": 1890798,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "cc4b905ab0e32e64bd7f334bd94f935001129f1f0952e5f1133f1da7f29c9e5b",
+      "size": 1892319,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.36.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "215168ed4995831951213da18f4d500f19fef47919502b30412bca8994e9df37",
-      "size": 1889064,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "72af401db8b541912a106b8a907c00ec069d069bb0feea4809c9893f25b36b9b",
+      "size": 1890585,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.36.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "b7b2a43769245513a9d2f371433d7dc2eb1aa1402c2f15dc0fe056484ceacf10",
-      "size": 148067979,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Setup.exe"
+      "sha256": "dffd331995113fd9177398caadff35393ecdc51fff3aada395a5e0d499a3852f",
+      "size": 148071889,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.36.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "ffb5720c4c9853afbc8726b71e73fafc3e09c1d814ce21827b8e65ebb2f7e855",
-      "size": 222580405,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "dfceebf05d91f523443f39198b3f6143ea1ee5a66dc4499362dff850bfe9d949",
+      "size": 222581971,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.36.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "095bc05a379ae1a29475bb4f51d9436d0b54f7dea8f5c2fd88a8ed3f37924fd6",
-      "size": 1721286,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/youtube-music.py"
+      "sha256": "9f76b53b9fbf676c88b79246908f4b8b5f7f02c0302d9efffcd56af785f12f1d",
+      "size": 1723430,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.36.0/youtube-music.py"
     }
   }
 }
