@@ -1,36 +1,36 @@
 {
-  "version": "1.34.3",
-  "name": "YouTube Music 1.34.3",
+  "version": "1.35.0",
+  "name": "YouTube Music 1.35.0",
   "published_at": "2026-12-19",
   "notes": {
-    "de": "Windows Auto-Updater & Diagnose-Fixes: YouTubeMusic-Setup.exe & Windows-Portable.zip wieder enthalten; LoAF own-Erkennung (kein Fehlalarm durch gtm.js), Sidebar-Scroll-Guard (#guide) & Updater missing_asset-Logging behoben.",
-    "en": "Windows Auto-Updater & Diagnose-Fixes: YouTubeMusic-Setup.exe & Windows-Portable.zip wieder enthalten; LoAF own-Erkennung (kein Fehlalarm durch gtm.js), Sidebar-Scroll-Guard (#guide) & Updater missing_asset-Logging behoben."
+    "de": "Style G (Mode 0): 5 originale F-4D/YF-4D Phantom II Lackierungen (SEA 1966, YF-4D 1974 Rot/Weiß, Hill Grey 1974, Euro-1 1980, Osean 1965), 3 Entfernungs-Tiers inkl. 4-Ship Finger-Four & 3-Ship Steigflug, blaue Nachbrenner-Variante, stärkere proportionale Kondensstreifen sowie Resize-/Ringpuffer-Reset. Enthält alle Windows-Artefakte (inkl. v1.34.4 Security-/WebEngine-Updates).",
+    "en": "Style G (Mode 0): 5 originale F-4D/YF-4D Phantom II Lackierungen (SEA 1966, YF-4D 1974 Rot/Weiß, Hill Grey 1974, Euro-1 1980, Osean 1965), 3 Entfernungs-Tiers inkl. 4-Ship Finger-Four & 3-Ship Steigflug, blaue Nachbrenner-Variante, stärkere proportionale Kondensstreifen sowie Resize-/Ringpuffer-Reset. Enthält alle Windows-Artefakte (inkl. v1.34.4 Security-/WebEngine-Updates)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "7be8e10cb3ef5ecbdd9e66b09be0cde90b01754128d2b40c295754e20fae4b46",
-      "size": 1884762,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.3/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "f8002fdd8425e0f8bd57cf6e08088b9cecdfcaa04844a2a255196db9624ba19c",
+      "size": 1890798,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "4765ceb7d745d6d9be471a7e19ca0e1a2fd4ab61dfe3dd2450708ba0f7afb093",
-      "size": 1883028,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.3/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "215168ed4995831951213da18f4d500f19fef47919502b30412bca8994e9df37",
+      "size": 1889064,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "030f72fa2ffd828b8766c1fbfc86ed4bb05a5069fa0b27314ee5e08200c26585",
-      "size": 147999048,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.3/YouTubeMusic-Setup.exe"
+      "sha256": "b7b2a43769245513a9d2f371433d7dc2eb1aa1402c2f15dc0fe056484ceacf10",
+      "size": 148067979,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "fdc21c16c7b4f352f0a738c7f7b23a9237148b9ee1e1d48da22102dca6590723",
-      "size": 222487957,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.3/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "ffb5720c4c9853afbc8726b71e73fafc3e09c1d814ce21827b8e65ebb2f7e855",
+      "size": 222580405,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "99fd42661988d5ced72e93b17148ffee3cf9760776b12c626792817f6f1edfbd",
-      "size": 1713380,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.3/youtube-music.py"
+      "sha256": "095bc05a379ae1a29475bb4f51d9436d0b54f7dea8f5c2fd88a8ed3f37924fd6",
+      "size": 1721286,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.35.0/youtube-music.py"
     }
   }
 }
