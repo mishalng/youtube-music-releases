@@ -1,6 +1,6 @@
 {
-  "version": "1.34.1",
-  "name": "YouTube Music 1.34.1",
+  "version": "1.34.2",
+  "name": "YouTube Music 1.34.2",
   "published_at": "2026-12-19",
   "notes": {
     "de": "Neues Update für YouTube Music Desktop mit Leistungsverbesserungen und Fehlerbehebungen.",
@@ -8,19 +8,19 @@
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "9981a48a1b69843f6cf09c5140b92b284aab65ca6494b964ea68f8f4103b635d",
-      "size": 1883252,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "b11b9079eaa76081e9c159b773dd43e97989f3c9de906419bf07bff7879b1f0a",
+      "size": 1884248,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.2/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "d5bec55a3fa58422ad9851f7d64673009ba2507a3bee029b6c2e78609617ccf4",
-      "size": 1881519,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "2e566eee1c8a953ee483dcc1520b64d5b02e20d0178763671529e8aeb6a5f41b",
+      "size": 1882514,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.2/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "8068da72d5bf2b539be897adb0c56436824f90d5156a46d74a968da3bcb86225",
-      "size": 1710207,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.1/youtube-music.py"
+      "sha256": "2d9409edfc6fa23e461b22211cca2b29707da8da9bb4a5458ab630e5ef0aaf75",
+      "size": 1712202,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.34.2/youtube-music.py"
     }
   }
 }
