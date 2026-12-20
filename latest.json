@@ -1,26 +1,36 @@
 {
-  "version": "1.40.1",
-  "name": "YouTube Music 1.40.1",
+  "version": "1.41.0",
+  "name": "YouTube Music 1.41.0",
   "published_at": "2026-12-20",
   "notes": {
-    "de": "Einstellungs-UI Feinschliff: Dynamisches 4+3 Choice-Chip-Grid mit Hysterese, scharfe QPainter-Chevrons in allen Dropdowns, kompakte 1040x715 Höhe ohne Leerraum/Scrolling & bereinigte Log-Statuszeile",
-    "en": "Einstellungs-UI Feinschliff: Dynamisches 4+3 Choice-Chip-Grid mit Hysterese, scharfe QPainter-Chevrons in allen Dropdowns, kompakte 1040x715 Höhe ohne Leerraum/Scrolling & bereinigte Log-Statuszeile"
+    "de": "Ace Combat 2 Militär-Overhaul (v1.41.0): Briefing Room jetzt tiefdunkler PS1-Kommandobunker nach Originalvideo (kobaltblaue Lüftungsschlitze, gedimmte Militär-Tastermatrix mit echtem Hash, gespiegelte F-4D-RCS-Signatur, neue taktische Seekarte in Bay 5 mit Y-Ölfeld, gelbem Angriffsvektor & SAM-Markern). Oilfield Strike militärisch verbarrikadiert (Panzer-Brüstungen, Bunker-Kasematten mit Schießscharten, 3 schwenkende Zwillings-Flak mit Mündungsfeuer, 2 SAM-Werfer, Stacheldraht-Brücken, Radar-Schüsseln, See-Sperrbojen & weiche Suchscheinwerfer-Kegel). Raketen-Easter-Egg deutlich langsamer und länger (Cruise 10,5–13,5s, SAM 7,4–9,5s, 768-Slot-Rauchspur 18,5s, Start direkt aus dem SAM-Launcher).",
+    "en": "Ace Combat 2 Militär-Overhaul (v1.41.0): Briefing Room jetzt tiefdunkler PS1-Kommandobunker nach Originalvideo (kobaltblaue Lüftungsschlitze, gedimmte Militär-Tastermatrix mit echtem Hash, gespiegelte F-4D-RCS-Signatur, neue taktische Seekarte in Bay 5 mit Y-Ölfeld, gelbem Angriffsvektor & SAM-Markern). Oilfield Strike militärisch verbarrikadiert (Panzer-Brüstungen, Bunker-Kasematten mit Schießscharten, 3 schwenkende Zwillings-Flak mit Mündungsfeuer, 2 SAM-Werfer, Stacheldraht-Brücken, Radar-Schüsseln, See-Sperrbojen & weiche Suchscheinwerfer-Kegel). Raketen-Easter-Egg deutlich langsamer und länger (Cruise 10,5–13,5s, SAM 7,4–9,5s, 768-Slot-Rauchspur 18,5s, Start direkt aus dem SAM-Launcher)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "133a92bf2b0678bdc102f30dfdf19806d500e88563fd398fde74444b169acd34",
-      "size": 1965537,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "f7e932327cf41404d967284a9b9f8a495013c779997f524193cf6e8c13627691",
+      "size": 1974196,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "013a080ac4875e0213a44f2d208be1df44057a96451836b6d175cf15578c7009",
-      "size": 1963800,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "6e815f9fbb22b75010397401aa468649bff38fe775ee303ecb971a872b133dde",
+      "size": 1972458,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Linux-Installer.zip"
+    },
+    "YouTubeMusic-Setup.exe": {
+      "sha256": "e5b9d11c16a6d7aeffd3aa2c18d83632f69fff11642090f18aa805dd60233b9b",
+      "size": 148123585,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Setup.exe"
+    },
+    "YouTubeMusic-Windows-Portable.zip": {
+      "sha256": "e565f113f6a766afc073eafafc15fbba9dfd84eb0771ee8fab1b5ad6ccb191f6",
+      "size": 222667169,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "862f40572adbfacf158706049e92139f87190ea4c82ef5c251c3b4fdc12de609",
-      "size": 1822757,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/youtube-music.py"
+      "sha256": "c0d103b8a84e503e0ad60c3d9fe6d5aa7cf3a56e236b0127566b1a869910fd1f",
+      "size": 1834170,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/youtube-music.py"
     }
   }
 }
