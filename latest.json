@@ -1,36 +1,36 @@
 {
-  "version": "1.38.0",
-  "name": "YouTube Music 1.38.0",
+  "version": "1.39.0",
+  "name": "YouTube Music 1.39.0",
   "published_at": "2026-12-20",
   "notes": {
-    "de": "Style G (Mode 10): Originalgetreuer Ace Combat 2 (PS1) Briefing Room als langsam rotierender 360°-Kommandobunker (War Room) nach echten Video-Frames (xJCHLncUnzA): königsblau gerippte Decke, smaragdgrüne Boden-Lichtpools, 5 gebogene CRT-Monitore (28-Streifen-Fisheye-Krümmung) mit beleuchteten 75-Knopf-Schaltpulten, Radar-Scope, Usea-Karte, Tactical-Grid, F-4D-Profil/Oszilloskop, Satelliten-Horizont & Phosphorgrün-Header (3 Paletten). Enthält alle Windows-Artefakte (inkl. v1.37.0 Oilfield Strike & v1.37.1 Settings-Fix).",
-    "en": "Style G (Mode 10): Originalgetreuer Ace Combat 2 (PS1) Briefing Room als langsam rotierender 360°-Kommandobunker (War Room) nach echten Video-Frames (xJCHLncUnzA): königsblau gerippte Decke, smaragdgrüne Boden-Lichtpools, 5 gebogene CRT-Monitore (28-Streifen-Fisheye-Krümmung) mit beleuchteten 75-Knopf-Schaltpulten, Radar-Scope, Usea-Karte, Tactical-Grid, F-4D-Profil/Oszilloskop, Satelliten-Horizont & Phosphorgrün-Header (3 Paletten). Enthält alle Windows-Artefakte (inkl. v1.37.0 Oilfield Strike & v1.37.1 Settings-Fix)."
+    "de": "Style G (Mode 10): Detail-Overhaul des Ace Combat 2 (PS1) Briefing Rooms zum nahtlosen 8-Bay 360°-War-Room — durchgehende gebogene Bunkerwand mit vertikalen Stahl-Mullions, Rack-LEDs & sekundären Status-Monitoren, radiale Deckenlamellen-Kuppel mit Querrippen, bündiges Schaltpult mit 108 beleuchteten Tasten/Bay, 8 einzigartige CRT-Displays (Radar, Usea-Karte, 3D-Tactical-Grid, F-4D-Dual-View/Oszilloskop, Satelliten-Horizont, Air-Traffic-Matrix, Carrier-Sonar, Comms/Ordnance), farblich passende Boden-Reflexionen & synchronisierter Typewriter-Header (3 Paletten). Inkl. aller Windows-Artefakte.",
+    "en": "Style G (Mode 10): Detail-Overhaul des Ace Combat 2 (PS1) Briefing Rooms zum nahtlosen 8-Bay 360°-War-Room — durchgehende gebogene Bunkerwand mit vertikalen Stahl-Mullions, Rack-LEDs & sekundären Status-Monitoren, radiale Deckenlamellen-Kuppel mit Querrippen, bündiges Schaltpult mit 108 beleuchteten Tasten/Bay, 8 einzigartige CRT-Displays (Radar, Usea-Karte, 3D-Tactical-Grid, F-4D-Dual-View/Oszilloskop, Satelliten-Horizont, Air-Traffic-Matrix, Carrier-Sonar, Comms/Ordnance), farblich passende Boden-Reflexionen & synchronisierter Typewriter-Header (3 Paletten). Inkl. aller Windows-Artefakte."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "e2210395c2b605f53cc1ea047913f217cff7817f91e8a8787d986f0adf90d881",
-      "size": 1942132,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "13ece654481522cf39d0db0044c3e169aaaab55c031f894ca5d589d40a4fbe8f",
+      "size": 1950818,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "d8fffe1eb2e0bae94cd6a979f20808d6370dc775bb487d6c0e0d049555dc50ee",
-      "size": 1940395,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "c5a6b4398bcf570076dea9a4112bce8e0106ebec868adf6adbdf613997fd9846",
+      "size": 1949081,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "782af81afe78fccf06b0316a0f8685a0817d3a9929dc39476d92783c3607532a",
-      "size": 148097418,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Setup.exe"
+      "sha256": "7ce8966451f6c96326338bad82ca9c4eee73b6547e268f91a94fcf75e73bf70b",
+      "size": 148131224,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "6370d9bcf9d93ad4c07ccea45a0019053ddeba0c51fd193353eab05c9386fa51",
-      "size": 222635358,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "fab62ddae42b9ef40f3eb97eb146059b652fa157c85ff9e4733d6f997789a9f6",
+      "size": 222644039,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "d17a1b1a5239b973aadd24fa4ba06d383bf4d6c19c21093a104ffb39dbe7f247",
-      "size": 1786185,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/youtube-music.py"
+      "sha256": "3996027454f387cb9be501deb46518aaabf40f7f89cb94cfe81d14d0aec0a201",
+      "size": 1799351,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/youtube-music.py"
     }
   }
 }
