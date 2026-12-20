@@ -1,26 +1,36 @@
 {
-  "version": "1.37.1",
-  "name": "YouTube Music 1.37.1",
+  "version": "1.38.0",
+  "name": "YouTube Music 1.38.0",
   "published_at": "2026-12-20",
   "notes": {
-    "de": "Einstellungs-UI komplett überarbeitet: Clipping-freies 4+3/3er Choice-Chip-Grid für alle 7 Vollbild-Stile, scrollfreie balancierte 2-Spalten-Aufteilung, 3-Spalten SoundScope-Blacklist-Popover & einheitliches One UI 9 Styling",
-    "en": "Einstellungs-UI komplett überarbeitet: Clipping-freies 4+3/3er Choice-Chip-Grid für alle 7 Vollbild-Stile, scrollfreie balancierte 2-Spalten-Aufteilung, 3-Spalten SoundScope-Blacklist-Popover & einheitliches One UI 9 Styling"
+    "de": "Style G (Mode 10): Originalgetreuer Ace Combat 2 (PS1) Briefing Room als langsam rotierender 360°-Kommandobunker (War Room) nach echten Video-Frames (xJCHLncUnzA): königsblau gerippte Decke, smaragdgrüne Boden-Lichtpools, 5 gebogene CRT-Monitore (28-Streifen-Fisheye-Krümmung) mit beleuchteten 75-Knopf-Schaltpulten, Radar-Scope, Usea-Karte, Tactical-Grid, F-4D-Profil/Oszilloskop, Satelliten-Horizont & Phosphorgrün-Header (3 Paletten). Enthält alle Windows-Artefakte (inkl. v1.37.0 Oilfield Strike & v1.37.1 Settings-Fix).",
+    "en": "Style G (Mode 10): Originalgetreuer Ace Combat 2 (PS1) Briefing Room als langsam rotierender 360°-Kommandobunker (War Room) nach echten Video-Frames (xJCHLncUnzA): königsblau gerippte Decke, smaragdgrüne Boden-Lichtpools, 5 gebogene CRT-Monitore (28-Streifen-Fisheye-Krümmung) mit beleuchteten 75-Knopf-Schaltpulten, Radar-Scope, Usea-Karte, Tactical-Grid, F-4D-Profil/Oszilloskop, Satelliten-Horizont & Phosphorgrün-Header (3 Paletten). Enthält alle Windows-Artefakte (inkl. v1.37.0 Oilfield Strike & v1.37.1 Settings-Fix)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "2c6d2fb2c8a5ea1e6dfa82474d1eb0e02039a5c2a6c622176274ca2dad2ccdd3",
-      "size": 1939683,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.37.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "e2210395c2b605f53cc1ea047913f217cff7817f91e8a8787d986f0adf90d881",
+      "size": 1942132,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "f9413278098352f9c03054b37b3804a645932fa596fe63c07b476af57debbd68",
-      "size": 1937947,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.37.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "d8fffe1eb2e0bae94cd6a979f20808d6370dc775bb487d6c0e0d049555dc50ee",
+      "size": 1940395,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Linux-Installer.zip"
+    },
+    "YouTubeMusic-Setup.exe": {
+      "sha256": "782af81afe78fccf06b0316a0f8685a0817d3a9929dc39476d92783c3607532a",
+      "size": 148097418,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Setup.exe"
+    },
+    "YouTubeMusic-Windows-Portable.zip": {
+      "sha256": "6370d9bcf9d93ad4c07ccea45a0019053ddeba0c51fd193353eab05c9386fa51",
+      "size": 222635358,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "b415291732dd082019f32f378fcdfd14b736013a1464993bcf7cfa5b7c4daedb",
-      "size": 1786253,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.37.1/youtube-music.py"
+      "sha256": "d17a1b1a5239b973aadd24fa4ba06d383bf4d6c19c21093a104ffb39dbe7f247",
+      "size": 1786185,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.38.0/youtube-music.py"
     }
   }
 }
