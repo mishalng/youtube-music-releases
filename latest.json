@@ -1,36 +1,36 @@
 {
-  "version": "1.42.0",
-  "name": "YouTube Music 1.42.0",
-  "published_at": "2026-12-20",
+  "version": "1.43.0",
+  "name": "YouTube Music 1.43.0",
+  "published_at": "2026-12-21",
   "notes": {
-    "de": "Ace Combat 2 Ultra-Detail-Pass (v1.42.0): Briefing Room mit genieteten Stahlpfeilern, sauberen B-01..B-08-Haubenplaketten, Kippschaltern, Warnstreifen an der Konsolenkante, dezenten Ecken-Klammern und massiv aufgerüsteten Displays auf allen 8 CRT-Bays (Radar-Vektoren/Tags, Usea-Höhenlinien/Wegpunkte/N38 E141, 3D-Gitterkuppen/Steilflugkurve/LOCK, F-4D-Callouts & audio-reaktive PWR/A2A-Balken, Orbit-Track/FOV 42, Seekarten-Plattformen/Nordpfeil, aktiver Sonar-Ping/Tiefenskala, AIM-Waffenrack/124.8 MHz). Oilfield Strike mit X-verstrebten Pfahl-Fachwerken bis zur Wasserlinie, Tank-Verstärkungsrippen, Gischt, Außen-Wachtürmen, AAA-Turmkuppeln, 4er-SAM-Zellen samt Startblitz, Marine-Boom-Sperrkette, Helipad-Markierung, 2-Bucket-Funken/Dampfschwaden, Tanker-Rauchfahne/Kran und Fregatten-Satcom.",
-    "en": "Ace Combat 2 Ultra-Detail-Pass (v1.42.0): Briefing Room mit genieteten Stahlpfeilern, sauberen B-01..B-08-Haubenplaketten, Kippschaltern, Warnstreifen an der Konsolenkante, dezenten Ecken-Klammern und massiv aufgerüsteten Displays auf allen 8 CRT-Bays (Radar-Vektoren/Tags, Usea-Höhenlinien/Wegpunkte/N38 E141, 3D-Gitterkuppen/Steilflugkurve/LOCK, F-4D-Callouts & audio-reaktive PWR/A2A-Balken, Orbit-Track/FOV 42, Seekarten-Plattformen/Nordpfeil, aktiver Sonar-Ping/Tiefenskala, AIM-Waffenrack/124.8 MHz). Oilfield Strike mit X-verstrebten Pfahl-Fachwerken bis zur Wasserlinie, Tank-Verstärkungsrippen, Gischt, Außen-Wachtürmen, AAA-Turmkuppeln, 4er-SAM-Zellen samt Startblitz, Marine-Boom-Sperrkette, Helipad-Markierung, 2-Bucket-Funken/Dampfschwaden, Tanker-Rauchfahne/Kran und Fregatten-Satcom."
+    "de": "Ace Combat 2 Kriegsschiffe (v1.43.0): Alle 4 Schiffe in Oilfield Strike wurden durch echte AC2-Kriegsschiffe ersetzt (AEGIS-Lenkwaffenkreuzer, Lenkwaffen-Zerstörer/Fregatte mit Helideck & Satcom, Raketen-Schnellboot sowie detaillierter Eskort-Zerstörer im Vordergrund mit schwenkender Richtung, rotierendem Radar, Rot/Grün-Positionslichtern und Strobe) — gecodet von Claude.",
+    "en": "Ace Combat 2 Kriegsschiffe (v1.43.0): Alle 4 Schiffe in Oilfield Strike wurden durch echte AC2-Kriegsschiffe ersetzt (AEGIS-Lenkwaffenkreuzer, Lenkwaffen-Zerstörer/Fregatte mit Helideck & Satcom, Raketen-Schnellboot sowie detaillierter Eskort-Zerstörer im Vordergrund mit schwenkender Richtung, rotierendem Radar, Rot/Grün-Positionslichtern und Strobe) — gecodet von Claude."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "9cc291f8d8ab538aab1ae5995f4aa5034937c470f8c28dd04315549f651fdbd2",
-      "size": 1984843,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "8fd0d42a4ce64cedbd8e7304e168cd4ca6cba2bd68f8bf6b5e0414f0180e9f98",
+      "size": 1988702,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "b2537ba739b5ca09163ef9192822605a988e78eabef12db2f42da7830f49af40",
-      "size": 1983105,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "0246ea053faf4b0c5c9457333697ba0a2cd9bbe8aa2a877f5a520ec0489f32e4",
+      "size": 1986964,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "de4c581c73084749faeb1730c992e0abcf5eb99a51f120302307a7d5cd90ce99",
-      "size": 148135115,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Setup.exe"
+      "sha256": "99a6a530120c73cfced3da86e9aa2f4525ffeb84699a1db426893a20291738f7",
+      "size": 148126693,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "e46c918486b11e8fd44d177dd16beb310be337c28dd307f03d7b70ade2ae29d4",
-      "size": 222678136,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "be70d5a501c0e015f8acbfb8b8ecfa370e20b4baeaf7bb984b1d181173a219a7",
+      "size": 222682152,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "2e0511812a980314faab7a26e911fb95e3753f006f05f3662176f991a867a4fb",
-      "size": 1849159,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/youtube-music.py"
+      "sha256": "d8c0c1d34a368ac53f90036eadcb4043901f074f0e27f8602af86c7e86c0614a",
+      "size": 1853433,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/youtube-music.py"
     }
   }
 }
