@@ -1,36 +1,26 @@
 {
-  "version": "1.39.0",
-  "name": "YouTube Music 1.39.0",
+  "version": "1.40.1",
+  "name": "YouTube Music 1.40.1",
   "published_at": "2026-12-20",
   "notes": {
-    "de": "Style G (Mode 10): Detail-Overhaul des Ace Combat 2 (PS1) Briefing Rooms zum nahtlosen 8-Bay 360°-War-Room — durchgehende gebogene Bunkerwand mit vertikalen Stahl-Mullions, Rack-LEDs & sekundären Status-Monitoren, radiale Deckenlamellen-Kuppel mit Querrippen, bündiges Schaltpult mit 108 beleuchteten Tasten/Bay, 8 einzigartige CRT-Displays (Radar, Usea-Karte, 3D-Tactical-Grid, F-4D-Dual-View/Oszilloskop, Satelliten-Horizont, Air-Traffic-Matrix, Carrier-Sonar, Comms/Ordnance), farblich passende Boden-Reflexionen & synchronisierter Typewriter-Header (3 Paletten). Inkl. aller Windows-Artefakte.",
-    "en": "Style G (Mode 10): Detail-Overhaul des Ace Combat 2 (PS1) Briefing Rooms zum nahtlosen 8-Bay 360°-War-Room — durchgehende gebogene Bunkerwand mit vertikalen Stahl-Mullions, Rack-LEDs & sekundären Status-Monitoren, radiale Deckenlamellen-Kuppel mit Querrippen, bündiges Schaltpult mit 108 beleuchteten Tasten/Bay, 8 einzigartige CRT-Displays (Radar, Usea-Karte, 3D-Tactical-Grid, F-4D-Dual-View/Oszilloskop, Satelliten-Horizont, Air-Traffic-Matrix, Carrier-Sonar, Comms/Ordnance), farblich passende Boden-Reflexionen & synchronisierter Typewriter-Header (3 Paletten). Inkl. aller Windows-Artefakte."
+    "de": "Einstellungs-UI Feinschliff: Dynamisches 4+3 Choice-Chip-Grid mit Hysterese, scharfe QPainter-Chevrons in allen Dropdowns, kompakte 1040x715 Höhe ohne Leerraum/Scrolling & bereinigte Log-Statuszeile",
+    "en": "Einstellungs-UI Feinschliff: Dynamisches 4+3 Choice-Chip-Grid mit Hysterese, scharfe QPainter-Chevrons in allen Dropdowns, kompakte 1040x715 Höhe ohne Leerraum/Scrolling & bereinigte Log-Statuszeile"
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "13ece654481522cf39d0db0044c3e169aaaab55c031f894ca5d589d40a4fbe8f",
-      "size": 1950818,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "133a92bf2b0678bdc102f30dfdf19806d500e88563fd398fde74444b169acd34",
+      "size": 1965537,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "c5a6b4398bcf570076dea9a4112bce8e0106ebec868adf6adbdf613997fd9846",
-      "size": 1949081,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Linux-Installer.zip"
-    },
-    "YouTubeMusic-Setup.exe": {
-      "sha256": "7ce8966451f6c96326338bad82ca9c4eee73b6547e268f91a94fcf75e73bf70b",
-      "size": 148131224,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Setup.exe"
-    },
-    "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "fab62ddae42b9ef40f3eb97eb146059b652fa157c85ff9e4733d6f997789a9f6",
-      "size": 222644039,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "013a080ac4875e0213a44f2d208be1df44057a96451836b6d175cf15578c7009",
+      "size": 1963800,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/YouTubeMusic-Linux-Installer.zip"
     },
     "youtube-music.py": {
-      "sha256": "3996027454f387cb9be501deb46518aaabf40f7f89cb94cfe81d14d0aec0a201",
-      "size": 1799351,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.39.0/youtube-music.py"
+      "sha256": "862f40572adbfacf158706049e92139f87190ea4c82ef5c251c3b4fdc12de609",
+      "size": 1822757,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.40.1/youtube-music.py"
     }
   }
 }
