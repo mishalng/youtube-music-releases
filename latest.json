@@ -1,36 +1,36 @@
 {
-  "version": "1.41.0",
-  "name": "YouTube Music 1.41.0",
+  "version": "1.42.0",
+  "name": "YouTube Music 1.42.0",
   "published_at": "2026-12-20",
   "notes": {
-    "de": "Ace Combat 2 Militär-Overhaul (v1.41.0): Briefing Room jetzt tiefdunkler PS1-Kommandobunker nach Originalvideo (kobaltblaue Lüftungsschlitze, gedimmte Militär-Tastermatrix mit echtem Hash, gespiegelte F-4D-RCS-Signatur, neue taktische Seekarte in Bay 5 mit Y-Ölfeld, gelbem Angriffsvektor & SAM-Markern). Oilfield Strike militärisch verbarrikadiert (Panzer-Brüstungen, Bunker-Kasematten mit Schießscharten, 3 schwenkende Zwillings-Flak mit Mündungsfeuer, 2 SAM-Werfer, Stacheldraht-Brücken, Radar-Schüsseln, See-Sperrbojen & weiche Suchscheinwerfer-Kegel). Raketen-Easter-Egg deutlich langsamer und länger (Cruise 10,5–13,5s, SAM 7,4–9,5s, 768-Slot-Rauchspur 18,5s, Start direkt aus dem SAM-Launcher).",
-    "en": "Ace Combat 2 Militär-Overhaul (v1.41.0): Briefing Room jetzt tiefdunkler PS1-Kommandobunker nach Originalvideo (kobaltblaue Lüftungsschlitze, gedimmte Militär-Tastermatrix mit echtem Hash, gespiegelte F-4D-RCS-Signatur, neue taktische Seekarte in Bay 5 mit Y-Ölfeld, gelbem Angriffsvektor & SAM-Markern). Oilfield Strike militärisch verbarrikadiert (Panzer-Brüstungen, Bunker-Kasematten mit Schießscharten, 3 schwenkende Zwillings-Flak mit Mündungsfeuer, 2 SAM-Werfer, Stacheldraht-Brücken, Radar-Schüsseln, See-Sperrbojen & weiche Suchscheinwerfer-Kegel). Raketen-Easter-Egg deutlich langsamer und länger (Cruise 10,5–13,5s, SAM 7,4–9,5s, 768-Slot-Rauchspur 18,5s, Start direkt aus dem SAM-Launcher)."
+    "de": "Ace Combat 2 Ultra-Detail-Pass (v1.42.0): Briefing Room mit genieteten Stahlpfeilern, sauberen B-01..B-08-Haubenplaketten, Kippschaltern, Warnstreifen an der Konsolenkante, dezenten Ecken-Klammern und massiv aufgerüsteten Displays auf allen 8 CRT-Bays (Radar-Vektoren/Tags, Usea-Höhenlinien/Wegpunkte/N38 E141, 3D-Gitterkuppen/Steilflugkurve/LOCK, F-4D-Callouts & audio-reaktive PWR/A2A-Balken, Orbit-Track/FOV 42, Seekarten-Plattformen/Nordpfeil, aktiver Sonar-Ping/Tiefenskala, AIM-Waffenrack/124.8 MHz). Oilfield Strike mit X-verstrebten Pfahl-Fachwerken bis zur Wasserlinie, Tank-Verstärkungsrippen, Gischt, Außen-Wachtürmen, AAA-Turmkuppeln, 4er-SAM-Zellen samt Startblitz, Marine-Boom-Sperrkette, Helipad-Markierung, 2-Bucket-Funken/Dampfschwaden, Tanker-Rauchfahne/Kran und Fregatten-Satcom.",
+    "en": "Ace Combat 2 Ultra-Detail-Pass (v1.42.0): Briefing Room mit genieteten Stahlpfeilern, sauberen B-01..B-08-Haubenplaketten, Kippschaltern, Warnstreifen an der Konsolenkante, dezenten Ecken-Klammern und massiv aufgerüsteten Displays auf allen 8 CRT-Bays (Radar-Vektoren/Tags, Usea-Höhenlinien/Wegpunkte/N38 E141, 3D-Gitterkuppen/Steilflugkurve/LOCK, F-4D-Callouts & audio-reaktive PWR/A2A-Balken, Orbit-Track/FOV 42, Seekarten-Plattformen/Nordpfeil, aktiver Sonar-Ping/Tiefenskala, AIM-Waffenrack/124.8 MHz). Oilfield Strike mit X-verstrebten Pfahl-Fachwerken bis zur Wasserlinie, Tank-Verstärkungsrippen, Gischt, Außen-Wachtürmen, AAA-Turmkuppeln, 4er-SAM-Zellen samt Startblitz, Marine-Boom-Sperrkette, Helipad-Markierung, 2-Bucket-Funken/Dampfschwaden, Tanker-Rauchfahne/Kran und Fregatten-Satcom."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "f7e932327cf41404d967284a9b9f8a495013c779997f524193cf6e8c13627691",
-      "size": 1974196,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "9cc291f8d8ab538aab1ae5995f4aa5034937c470f8c28dd04315549f651fdbd2",
+      "size": 1984843,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "6e815f9fbb22b75010397401aa468649bff38fe775ee303ecb971a872b133dde",
-      "size": 1972458,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "b2537ba739b5ca09163ef9192822605a988e78eabef12db2f42da7830f49af40",
+      "size": 1983105,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "e5b9d11c16a6d7aeffd3aa2c18d83632f69fff11642090f18aa805dd60233b9b",
-      "size": 148123585,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Setup.exe"
+      "sha256": "de4c581c73084749faeb1730c992e0abcf5eb99a51f120302307a7d5cd90ce99",
+      "size": 148135115,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "e565f113f6a766afc073eafafc15fbba9dfd84eb0771ee8fab1b5ad6ccb191f6",
-      "size": 222667169,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "e46c918486b11e8fd44d177dd16beb310be337c28dd307f03d7b70ade2ae29d4",
+      "size": 222678136,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "c0d103b8a84e503e0ad60c3d9fe6d5aa7cf3a56e236b0127566b1a869910fd1f",
-      "size": 1834170,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.41.0/youtube-music.py"
+      "sha256": "2e0511812a980314faab7a26e911fb95e3753f006f05f3662176f991a867a4fb",
+      "size": 1849159,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.42.0/youtube-music.py"
     }
   }
 }
