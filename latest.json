@@ -1,36 +1,36 @@
 {
-  "version": "1.44.0",
-  "name": "YouTube Music 1.44.0",
+  "version": "1.45.0",
+  "name": "YouTube Music 1.45.0",
   "published_at": "2026-12-21",
   "notes": {
-    "de": "Quellgetreues Ace Combat 2 Update: Briefing Room (f5VASZAd1x8) mit kobaltblauer Deckenkuppel, 40 radialen Stahlrippen & Lüftungsschlitzen, 3-Panel-Hauben, trapezförmigen NORAD-Tastaturen, nativem F-4D-Seiten-/Draufsicht-Dossier, leuchtender Erdkugel-Limb & 3D-Threat-Orb auf B-07 (palettengetreu) sowie sauberem schwarzem Boden ohne HUD-Klammern. Oilfield Strike (xJCHLncUnzA) ergänzt um synchronisierte 3er-AAA-Leuchtspur-Salven mit Mündungsblitz, Flak-Rauchwirbel, Fernflanken-Explosionen, Deck-Rohrleitungen und sanfte Deck-Glow-Pulse.",
-    "en": "Quellgetreues Ace Combat 2 Update: Briefing Room (f5VASZAd1x8) mit kobaltblauer Deckenkuppel, 40 radialen Stahlrippen & Lüftungsschlitzen, 3-Panel-Hauben, trapezförmigen NORAD-Tastaturen, nativem F-4D-Seiten-/Draufsicht-Dossier, leuchtender Erdkugel-Limb & 3D-Threat-Orb auf B-07 (palettengetreu) sowie sauberem schwarzem Boden ohne HUD-Klammern. Oilfield Strike (xJCHLncUnzA) ergänzt um synchronisierte 3er-AAA-Leuchtspur-Salven mit Mündungsblitz, Flak-Rauchwirbel, Fernflanken-Explosionen, Deck-Rohrleitungen und sanfte Deck-Glow-Pulse."
+    "de": "Ace Combat 2 Oilfield Strike Upgrade: Authentische US-Navy-Schiffsrümpfe (CG-47 Ticonderoga, DDG-51 Arleigh Burke, PC-1 Cyclone, Foreground-DDG-51 Flt I/II mit gewinkelten SPY-1A/B/D-Panels, Mk45, Mk41 VLS, Harpoon, CIWS), rotierende 3D-Parabolradare (AN/SPS-49, AN/SPS-67, SPG-62 + Plattform-Gittermast-Radare) sowie F-4 Phantom II Kampf-Easter-Egg mit AN/ALE-40 Flares und zufälliger Bewaffnung (M61A1 Vulcan / SUU-16/A, AIM-7 Sparrow, AIM-9 Sidewinder, Mk-82 TER/MER, GBU-12 Paveway, AGM-65 Maverick, AGM-88 HARM SEAD, LAU-3 Raketen).",
+    "en": "Ace Combat 2 Oilfield Strike Upgrade: Authentische US-Navy-Schiffsrümpfe (CG-47 Ticonderoga, DDG-51 Arleigh Burke, PC-1 Cyclone, Foreground-DDG-51 Flt I/II mit gewinkelten SPY-1A/B/D-Panels, Mk45, Mk41 VLS, Harpoon, CIWS), rotierende 3D-Parabolradare (AN/SPS-49, AN/SPS-67, SPG-62 + Plattform-Gittermast-Radare) sowie F-4 Phantom II Kampf-Easter-Egg mit AN/ALE-40 Flares und zufälliger Bewaffnung (M61A1 Vulcan / SUU-16/A, AIM-7 Sparrow, AIM-9 Sidewinder, Mk-82 TER/MER, GBU-12 Paveway, AGM-65 Maverick, AGM-88 HARM SEAD, LAU-3 Raketen)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "d6b11dfe79333afe3863281ec215137150f938851ecbc63d83268b913f303b1f",
-      "size": 1993574,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "05caba55edbcd5844a9f0ea3636f1c0cc383878bf45de3319ad1f366ae3067c9",
+      "size": 2016375,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "884c66dcfbce852b3a6b6fe00a088e9df79bdbf74a79eeefd65d4d0045d844c9",
-      "size": 1991836,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "0671bf4b8adeed259d878e2a20bf6bf4753927e54ceac928ad79d6b7ed6ee7c6",
+      "size": 2014637,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "98388bb4b709fb353aeba540cffb7a2c4a113a13f78ab5d982176bebd9040149",
-      "size": 148119871,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Setup.exe"
+      "sha256": "fce3592ef35134224c91fed7fd337336d73b84f213363e0204c6d01028f97951",
+      "size": 148142688,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "ca2a428845f7155cbc8c22662072fa890f8597fe30cd3412a7c588d0c7e241cf",
-      "size": 222687642,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "bee1d8818f62bc1aa53af7458f10f7ce32e75584e0631c6776abd30b108a729f",
+      "size": 222710156,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "8dabe94d1e2cac56fbd7d97788d7362abe42cf6fefa57481537d0ad09058edc1",
-      "size": 1863415,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/youtube-music.py"
+      "sha256": "3d4c6815b5ca0aee09c04747622d99b2177a9e5c58b1e03e2b3d2c3baec4fc41",
+      "size": 1898639,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/youtube-music.py"
     }
   }
 }
