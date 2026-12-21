@@ -1,36 +1,36 @@
 {
-  "version": "1.43.0",
-  "name": "YouTube Music 1.43.0",
+  "version": "1.43.1",
+  "name": "YouTube Music 1.43.1",
   "published_at": "2026-12-21",
   "notes": {
-    "de": "Ace Combat 2 Kriegsschiffe (v1.43.0): Alle 4 Schiffe in Oilfield Strike wurden durch echte AC2-Kriegsschiffe ersetzt (AEGIS-Lenkwaffenkreuzer, Lenkwaffen-Zerstörer/Fregatte mit Helideck & Satcom, Raketen-Schnellboot sowie detaillierter Eskort-Zerstörer im Vordergrund mit schwenkender Richtung, rotierendem Radar, Rot/Grün-Positionslichtern und Strobe) — gecodet von Claude.",
-    "en": "Ace Combat 2 Kriegsschiffe (v1.43.0): Alle 4 Schiffe in Oilfield Strike wurden durch echte AC2-Kriegsschiffe ersetzt (AEGIS-Lenkwaffenkreuzer, Lenkwaffen-Zerstörer/Fregatte mit Helideck & Satcom, Raketen-Schnellboot sowie detaillierter Eskort-Zerstörer im Vordergrund mit schwenkender Richtung, rotierendem Radar, Rot/Grün-Positionslichtern und Strobe) — gecodet von Claude."
+    "de": "Diagnose-Erweiterungen: Frame-Cadence-Sampler (Vollbild-Visualizer), webglcontextlost-Listener, IPC-Drop-Zähler pro Grund (inkl. RecursionError-Schutz), einmaliges WebGPU-WARN und 1000-Zeilen-Log-Export.",
+    "en": "Diagnose-Erweiterungen: Frame-Cadence-Sampler (Vollbild-Visualizer), webglcontextlost-Listener, IPC-Drop-Zähler pro Grund (inkl. RecursionError-Schutz), einmaliges WebGPU-WARN und 1000-Zeilen-Log-Export."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "8fd0d42a4ce64cedbd8e7304e168cd4ca6cba2bd68f8bf6b5e0414f0180e9f98",
-      "size": 1988702,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "3e9546a7400389234ed1df1749ebe19c9d8033ab41a3b1ac9ff4ffff75dbc372",
+      "size": 1990494,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "0246ea053faf4b0c5c9457333697ba0a2cd9bbe8aa2a877f5a520ec0489f32e4",
-      "size": 1986964,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "56f72d9f0382ab38934fe8f61e25ca91b5eca0580ecbdfee4d2368b48111225a",
+      "size": 1988757,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "99a6a530120c73cfced3da86e9aa2f4525ffeb84699a1db426893a20291738f7",
-      "size": 148126693,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Setup.exe"
+      "sha256": "74b86731a7d73ac2a12ebd671f794ff25ddcf52e8025edd2831dfb835127ab80",
+      "size": 148120310,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "be70d5a501c0e015f8acbfb8b8ecfa370e20b4baeaf7bb984b1d181173a219a7",
-      "size": 222682152,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "2b1c5f948c31e04c9f3ba0bc3b1889aa63b0a268a4341545d32698dc64114e25",
+      "size": 222684417,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "d8c0c1d34a368ac53f90036eadcb4043901f074f0e27f8602af86c7e86c0614a",
-      "size": 1853433,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.0/youtube-music.py"
+      "sha256": "8c959ac17539d8bda9319220015fe535737ace960487f0a859460f1e47861a26",
+      "size": 1858569,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/youtube-music.py"
     }
   }
 }
