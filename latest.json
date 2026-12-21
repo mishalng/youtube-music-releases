@@ -1,36 +1,36 @@
 {
-  "version": "1.43.1",
-  "name": "YouTube Music 1.43.1",
+  "version": "1.44.0",
+  "name": "YouTube Music 1.44.0",
   "published_at": "2026-12-21",
   "notes": {
-    "de": "Diagnose-Erweiterungen: Frame-Cadence-Sampler (Vollbild-Visualizer), webglcontextlost-Listener, IPC-Drop-Zähler pro Grund (inkl. RecursionError-Schutz), einmaliges WebGPU-WARN und 1000-Zeilen-Log-Export.",
-    "en": "Diagnose-Erweiterungen: Frame-Cadence-Sampler (Vollbild-Visualizer), webglcontextlost-Listener, IPC-Drop-Zähler pro Grund (inkl. RecursionError-Schutz), einmaliges WebGPU-WARN und 1000-Zeilen-Log-Export."
+    "de": "Quellgetreues Ace Combat 2 Update: Briefing Room (f5VASZAd1x8) mit kobaltblauer Deckenkuppel, 40 radialen Stahlrippen & Lüftungsschlitzen, 3-Panel-Hauben, trapezförmigen NORAD-Tastaturen, nativem F-4D-Seiten-/Draufsicht-Dossier, leuchtender Erdkugel-Limb & 3D-Threat-Orb auf B-07 (palettengetreu) sowie sauberem schwarzem Boden ohne HUD-Klammern. Oilfield Strike (xJCHLncUnzA) ergänzt um synchronisierte 3er-AAA-Leuchtspur-Salven mit Mündungsblitz, Flak-Rauchwirbel, Fernflanken-Explosionen, Deck-Rohrleitungen und sanfte Deck-Glow-Pulse.",
+    "en": "Quellgetreues Ace Combat 2 Update: Briefing Room (f5VASZAd1x8) mit kobaltblauer Deckenkuppel, 40 radialen Stahlrippen & Lüftungsschlitzen, 3-Panel-Hauben, trapezförmigen NORAD-Tastaturen, nativem F-4D-Seiten-/Draufsicht-Dossier, leuchtender Erdkugel-Limb & 3D-Threat-Orb auf B-07 (palettengetreu) sowie sauberem schwarzem Boden ohne HUD-Klammern. Oilfield Strike (xJCHLncUnzA) ergänzt um synchronisierte 3er-AAA-Leuchtspur-Salven mit Mündungsblitz, Flak-Rauchwirbel, Fernflanken-Explosionen, Deck-Rohrleitungen und sanfte Deck-Glow-Pulse."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "3e9546a7400389234ed1df1749ebe19c9d8033ab41a3b1ac9ff4ffff75dbc372",
-      "size": 1990494,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "d6b11dfe79333afe3863281ec215137150f938851ecbc63d83268b913f303b1f",
+      "size": 1993574,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "56f72d9f0382ab38934fe8f61e25ca91b5eca0580ecbdfee4d2368b48111225a",
-      "size": 1988757,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "884c66dcfbce852b3a6b6fe00a088e9df79bdbf74a79eeefd65d4d0045d844c9",
+      "size": 1991836,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "74b86731a7d73ac2a12ebd671f794ff25ddcf52e8025edd2831dfb835127ab80",
-      "size": 148120310,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Setup.exe"
+      "sha256": "98388bb4b709fb353aeba540cffb7a2c4a113a13f78ab5d982176bebd9040149",
+      "size": 148119871,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "2b1c5f948c31e04c9f3ba0bc3b1889aa63b0a268a4341545d32698dc64114e25",
-      "size": 222684417,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "ca2a428845f7155cbc8c22662072fa890f8597fe30cd3412a7c588d0c7e241cf",
+      "size": 222687642,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "8c959ac17539d8bda9319220015fe535737ace960487f0a859460f1e47861a26",
-      "size": 1858569,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.43.1/youtube-music.py"
+      "sha256": "8dabe94d1e2cac56fbd7d97788d7362abe42cf6fefa57481537d0ad09058edc1",
+      "size": 1863415,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.44.0/youtube-music.py"
     }
   }
 }
