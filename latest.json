@@ -1,36 +1,36 @@
 {
-  "version": "1.45.0",
-  "name": "YouTube Music 1.45.0",
-  "published_at": "2026-12-21",
+  "version": "1.45.1",
+  "name": "YouTube Music 1.45.1",
+  "published_at": "2026-12-22",
   "notes": {
-    "de": "Ace Combat 2 Oilfield Strike Upgrade: Authentische US-Navy-Schiffsrümpfe (CG-47 Ticonderoga, DDG-51 Arleigh Burke, PC-1 Cyclone, Foreground-DDG-51 Flt I/II mit gewinkelten SPY-1A/B/D-Panels, Mk45, Mk41 VLS, Harpoon, CIWS), rotierende 3D-Parabolradare (AN/SPS-49, AN/SPS-67, SPG-62 + Plattform-Gittermast-Radare) sowie F-4 Phantom II Kampf-Easter-Egg mit AN/ALE-40 Flares und zufälliger Bewaffnung (M61A1 Vulcan / SUU-16/A, AIM-7 Sparrow, AIM-9 Sidewinder, Mk-82 TER/MER, GBU-12 Paveway, AGM-65 Maverick, AGM-88 HARM SEAD, LAU-3 Raketen).",
-    "en": "Ace Combat 2 Oilfield Strike Upgrade: Authentische US-Navy-Schiffsrümpfe (CG-47 Ticonderoga, DDG-51 Arleigh Burke, PC-1 Cyclone, Foreground-DDG-51 Flt I/II mit gewinkelten SPY-1A/B/D-Panels, Mk45, Mk41 VLS, Harpoon, CIWS), rotierende 3D-Parabolradare (AN/SPS-49, AN/SPS-67, SPG-62 + Plattform-Gittermast-Radare) sowie F-4 Phantom II Kampf-Easter-Egg mit AN/ALE-40 Flares und zufälliger Bewaffnung (M61A1 Vulcan / SUU-16/A, AIM-7 Sparrow, AIM-9 Sidewinder, Mk-82 TER/MER, GBU-12 Paveway, AGM-65 Maverick, AGM-88 HARM SEAD, LAU-3 Raketen)."
+    "de": "Windows Early-Crash-Log: faulthandler, startup-crash.log (Portable: data\\startup-crash.log, sonst %LOCALAPPDATA%\\YouTubeMusicDesktop\\startup-crash.log, 512-KB-Kürzung), MessageBoxW-Fehlerdialog vor PIL/PyQt6-Imports sowie sys.stderr-Guard in _log_unhandled_exception.",
+    "en": "Windows Early-Crash-Log: faulthandler, startup-crash.log (Portable: data\\startup-crash.log, sonst %LOCALAPPDATA%\\YouTubeMusicDesktop\\startup-crash.log, 512-KB-Kürzung), MessageBoxW-Fehlerdialog vor PIL/PyQt6-Imports sowie sys.stderr-Guard in _log_unhandled_exception."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "05caba55edbcd5844a9f0ea3636f1c0cc383878bf45de3319ad1f366ae3067c9",
-      "size": 2016375,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "79e68a6204c6abde8dfbf393a9283ba2db72cf7298881c308f612c6c5d376754",
+      "size": 2017135,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.1/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "0671bf4b8adeed259d878e2a20bf6bf4753927e54ceac928ad79d6b7ed6ee7c6",
-      "size": 2014637,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "d9df6ca22994f4f954e0a43e549c38d96b09b28f2fe95dd0f13a174c85735049",
+      "size": 2015398,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.1/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "fce3592ef35134224c91fed7fd337336d73b84f213363e0204c6d01028f97951",
-      "size": 148142688,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Setup.exe"
+      "sha256": "5c3b20f3d6650b384b64b773359d9e8d42e21a0610138d2da7eea9ebaccc91ae",
+      "size": 148136097,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.1/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "bee1d8818f62bc1aa53af7458f10f7ce32e75584e0631c6776abd30b108a729f",
-      "size": 222710156,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "d51e4681f377b0f7a11152b3ced696cd5b29fc18edf55aeb734984dbac4ca3fa",
+      "size": 222712699,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.1/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "3d4c6815b5ca0aee09c04747622d99b2177a9e5c58b1e03e2b3d2c3baec4fc41",
-      "size": 1898639,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.0/youtube-music.py"
+      "sha256": "b42a54e2ce622bcfddef711310f5c263719ef803a4eafee4cc5fab88fd1ae512",
+      "size": 1901470,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.1/youtube-music.py"
     }
   }
 }
