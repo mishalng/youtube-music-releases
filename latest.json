@@ -1,36 +1,36 @@
 {
-  "version": "1.45.2",
-  "name": "YouTube Music 1.45.2",
-  "published_at": "2026-12-24",
+  "version": "1.45.3",
+  "name": "YouTube Music 1.45.3",
+  "published_at": "2026-12-25",
   "notes": {
-    "de": "Fix: NB-MLa SIGTRAP-Crash (QtWebEngine 6.140.1) und UA-Pingpong/Google-/sorry-Endlos-Redirect behoben (Per-Request Auth-UA + geleerte Sec-CH-UA* im NetworkAdBlocker, konsistentes stealth_script mit navigator.userAgent/appVersion und AUTH_WWW_GOOGLE_PATHS, Iframe-Schutz für RotateCookiesPage).",
-    "en": "Fix: NB-MLa SIGTRAP-Crash (QtWebEngine 6.140.1) und UA-Pingpong/Google-/sorry-Endlos-Redirect behoben (Per-Request Auth-UA + geleerte Sec-CH-UA* im NetworkAdBlocker, konsistentes stealth_script mit navigator.userAgent/appVersion und AUTH_WWW_GOOGLE_PATHS, Iframe-Schutz für RotateCookiesPage)."
+    "de": "Sicherheits- & Haertungs-Update (v1.45.3): Authorization/Bearer/Query-Sanitizer vor Crashlog-Start aktiv, atomare .1-Rotation fuer startup-crash.log, Google-Auth-Pfadsegment-Pruefung, firstPartyUrl.isValid(), Updater-URL Traversal-/Prefix-Guard sowie PyQt6-Qt6>=6.12.1 Baseline.",
+    "en": "Sicherheits- & Haertungs-Update (v1.45.3): Authorization/Bearer/Query-Sanitizer vor Crashlog-Start aktiv, atomare .1-Rotation fuer startup-crash.log, Google-Auth-Pfadsegment-Pruefung, firstPartyUrl.isValid(), Updater-URL Traversal-/Prefix-Guard sowie PyQt6-Qt6>=6.12.1 Baseline."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "a91ac0f3d8c10dc0703d704c2cdbe6f9fad0ad3f81131929ecd4945970026c67",
-      "size": 2017481,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.2/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "fb78ec0afa447498a63e0f7d8ecc266327f2884fcf96a4ec13e90a59853e2ff0",
+      "size": 2017785,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.3/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "17ab0b7530101a4a3169598338800e6fb8b587ae3359891547f6b779bf1edc8b",
-      "size": 2015743,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.2/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "451ae63571fd37aaf02a04e6c153636cf47136b364570836131a682ef0ea1c2a",
+      "size": 2016047,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.3/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "7f6a3b90b8d9520eada9e9e242bc98b174637af513b5c6e162857476a68ef500",
-      "size": 148130196,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.2/YouTubeMusic-Setup.exe"
+      "sha256": "6e9f5ebee72134f868da430ddb76a026f019a2c58b20e901410492031fb6952a",
+      "size": 148179172,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.3/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "3f885660bff93437e19a2a648edd1a764378fac0ec985ebaff7e5b1e9026145b",
-      "size": 222713057,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.2/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "748db396b2ae2c4cf92a2cbc2b7082b452876cc549a97f24477af3abf5f9b026",
+      "size": 222816250,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.3/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "120dd8f7cb1a94195a18c9d10d9e9a8c28d3c1b6b7d2bb52058a786451981186",
-      "size": 1901884,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.2/youtube-music.py"
+      "sha256": "ca5e0e8db95c6103339f43bd78d8856e921e665c4946314f93e3c3486c915a06",
+      "size": 1902714,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.3/youtube-music.py"
     }
   }
 }
