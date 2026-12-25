@@ -1,36 +1,36 @@
 {
-  "version": "1.45.5",
-  "name": "YouTube Music 1.45.5",
-  "published_at": "2026-12-25",
+  "version": "1.45.6",
+  "name": "YouTube Music 1.45.6",
+  "published_at": "2026-12-26",
   "notes": {
-    "de": "Fix: NB-MLa Teardown-Crash (RuntimeError CustomWebEnginePage deleted) in _resync_web_transparency() per sip.isdeleted() behoben und alle JS-Bundle-Loader (WMP-XP, Lofi-ASCII, UI-Diagnostics) wie SoundScope auf embedded-first umgestellt (keine veralteten On-Disk-Assets & keine Hash-Mismatch-Warnung mehr nach Script-Auto-Update).",
-    "en": "Fix: NB-MLa Teardown-Crash (RuntimeError CustomWebEnginePage deleted) in _resync_web_transparency() per sip.isdeleted() behoben und alle JS-Bundle-Loader (WMP-XP, Lofi-ASCII, UI-Diagnostics) wie SoundScope auf embedded-first umgestellt (keine veralteten On-Disk-Assets & keine Hash-Mismatch-Warnung mehr nach Script-Auto-Update)."
+    "de": "Lazy-Visualizer: Es wird nur noch das aktive Visualizer-Bundle (~173-625 KB) pro Seitenaufruf geladen (-60 MB PSS auf NB-MLa ohne CPU-Regression).",
+    "en": "Lazy-Visualizer: Es wird nur noch das aktive Visualizer-Bundle (~173-625 KB) pro Seitenaufruf geladen (-60 MB PSS auf NB-MLa ohne CPU-Regression)."
   },
   "files": {
     "YouTubeMusic-CachyOS-Installer.zip": {
-      "sha256": "060cd9a53032774865389d83a3d5fb1536b91b425f2016bfdb590c63be31c5e3",
-      "size": 2018968,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.5/YouTubeMusic-CachyOS-Installer.zip"
+      "sha256": "c8bffd886ea970af592cd20743f63158cfb8bca7c2bc1cf50df966552db9184f",
+      "size": 2019540,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.6/YouTubeMusic-CachyOS-Installer.zip"
     },
     "YouTubeMusic-Linux-Installer.zip": {
-      "sha256": "720c06a7a6112d46ea5fda46289afb467af05ded2e607fc0c11d237bc45f394a",
-      "size": 2017230,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.5/YouTubeMusic-Linux-Installer.zip"
+      "sha256": "fa88ab49e70a6cb997a8c5a6337e9b94a3f1797773b6754d8f4e82c886f55da6",
+      "size": 2017802,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.6/YouTubeMusic-Linux-Installer.zip"
     },
     "YouTubeMusic-Setup.exe": {
-      "sha256": "afb6255fb82b1f5be85b771cd16c1f0c0c9cea6c0d2a638748ed2908552ea924",
-      "size": 148197461,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.5/YouTubeMusic-Setup.exe"
+      "sha256": "b6398d537b35f16102738099d56bd7dc85134ab602e3759ec8c0864d8f8c568a",
+      "size": 148196553,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.6/YouTubeMusic-Setup.exe"
     },
     "YouTubeMusic-Windows-Portable.zip": {
-      "sha256": "b27d80f220f8c4f0a3ca2c908ba38915da04fb1e74606eb1466c29caa43b07ef",
-      "size": 222816990,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.5/YouTubeMusic-Windows-Portable.zip"
+      "sha256": "c441b6344c30e99c7c7ac1702646060a2fa85ccbd459bcb60376e746cf58c8d2",
+      "size": 222818193,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.6/YouTubeMusic-Windows-Portable.zip"
     },
     "youtube-music.py": {
-      "sha256": "bf5014e1515cb3870dbc5bfd33284a493facf080498a33879a37ed3d0a7b59c6",
-      "size": 1907207,
-      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.5/youtube-music.py"
+      "sha256": "f452e4b4088a6be6e2371f002c7093bb0d3132350ab666665262b83a6dff56d3",
+      "size": 1909436,
+      "url": "https://github.com/mishalng/youtube-music-releases/releases/download/v1.45.6/youtube-music.py"
     }
   }
 }
